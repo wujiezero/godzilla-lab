@@ -1,5 +1,8 @@
-# 这个仓库只放发行说明，不放源代码：默认全部忽略，只放行下面几项
+# 这个仓库只放发行说明和截图，不放源代码：默认全部忽略，只放行下面几项
 *
 !.gitignore
 !README.md
 !latest.json
+!images/
+!images/*.jpg
+!images/*.png
