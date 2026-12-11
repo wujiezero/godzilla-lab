@@ -1,5 +1,5 @@
 {
-  "latest": "1.2",
-  "url": "https://github.com/wujiezero/godzilla-lab/releases/tag/v1.2",
-  "notes": "配对改由 Mac 本机确认并显示 6 位确认码；修复 iPhone 代理/VPN 下配对超时；中继增加会话创建限流。"
+  "latest": "1.3",
+  "url": "https://github.com/wujiezero/godzilla-lab/releases/tag/v1.3",
+  "notes": "配对改由 Mac 本机确认并显示 8 位确认码；配对 hello 增加设备签名；中继会话创建限流；修复 iPhone 代理/VPN 配对超时。"
 }
