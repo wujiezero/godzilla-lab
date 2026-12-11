@@ -1,5 +1,5 @@
 {
-  "latest": "1.1",
-  "url": "https://github.com/wujiezero/godzilla-lab/releases/tag/v1.1",
-  "notes": "iPhone 客户端与中继配对、iPad 分栏、大字号布局、应用锁；Mac/Web/iPhone 展示名称中性化；作品库与视频队列体验改进。"
+  "latest": "1.2",
+  "url": "https://github.com/wujiezero/godzilla-lab/releases/tag/v1.2",
+  "notes": "配对改由 Mac 本机确认并显示 6 位确认码；修复 iPhone 代理/VPN 下配对超时；中继增加会话创建限流。"
 }
